@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+portfolio_data.csv
+portfolio_summary.csv
